@@ -23,3 +23,19 @@
         }
         this.nome = nome;
     }
+
+---
+### Métodos
+
+ - Apesar dos métodos serem declarados nesta classe, suas especificidades são feitas nas classes as quais o utilizam, mesmo assim, eles são declarados nesta classe.
+
+~~~CorpoCeleste.java
+    public abstract String descricao();
+
+    public abstract double calcularVolume();
+
+    public abstract double calcularSuperficie();
+
+    public abstract double calcularDensidade();
+
+    public abstract double calcularGravidade();
