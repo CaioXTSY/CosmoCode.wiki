@@ -23,11 +23,12 @@
         }
         this.nome = nome;
     }
+~~~
 
 ---
 ### Métodos
 
- - Apesar dos métodos serem declarados nesta classe, suas especificidades são feitas nas classes as quais o utilizam, mesmo assim, eles são declarados nesta classe.
+ - Para utilizar-se do conceito de abstração os métodos são declarados nesta classe, mas suas especificidades são feitas nas classes que os utilizam.
 
 ~~~CorpoCeleste.java
     public abstract String descricao();
@@ -39,3 +40,4 @@
     public abstract double calcularDensidade();
 
     public abstract double calcularGravidade();
+~~~
