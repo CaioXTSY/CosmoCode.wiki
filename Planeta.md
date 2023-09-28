@@ -10,7 +10,7 @@
 ---
 ### Atributos
 
-- Além de ter os três atributos da classe CorpoCeleste, a classe planeta ainda apresenta mais cinco atributos para um maior detalhamento na criação deste tipo de objeto. Seus valores são recebidos por meio de getters e atribuidos por meio de setters. Segue o trecho exemplo para o atributo de numeroDeLuas.
+- Além de ter os três atributos da classe CorpoCeleste, a classe planeta ainda apresenta mais cinco atributos para um maior detalhamento na criação deste tipo de objeto. Seus valores são recebidos por meio de getters e atribuídos por meio de setters. Segue o trecho exemplo para o atributo de numeroDeLuas.
 
 ~~~Planeta.java
     public int getNumeroDeLuas() {
