@@ -1,4 +1,4 @@
-# Classe CorpoCeleste
+# Classe CorpoCeleste 💫
 
 <br>
 <div align="center">
