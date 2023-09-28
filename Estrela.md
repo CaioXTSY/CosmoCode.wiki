@@ -10,7 +10,7 @@
 ---
 ### Atributos
 
-- Além de ter os três atributos da classe CorpoCeleste, a classe estrela ainda apresenta mais cinco atributos para um maior detalhamento na criação deste tipo de objeto. Seus valores são recebidos por meio de getters e atribuidos por meio de setters. Segue o trecho exemplo para o atributo de temperatura.
+- Além de ter os três atributos da classe CorpoCeleste, a classe estrela ainda apresenta mais cinco atributos para um maior detalhamento na criação deste tipo de objeto. Seus valores são recebidos por meio de getters e atribuídos por meio de setters. Segue o trecho exemplo para o atributo de temperatura.
 
 ~~~Estrela.java
     public double getTemperatura() {
@@ -28,7 +28,7 @@
 ---
 ### Métodos
 
-- Utilizando-se dos métodos declarados na superclasse CorpoCeleste, o usuário poderá visualizar informações extras sobre o astro selecionado, neste caso, as Estrelas criadas por ele. Segue o trecho de código para o calculo do volume de uma estrela.
+- Utilizando-se dos métodos declarados na superclasse CorpoCeleste, o usuário poderá visualizar informações extras sobre o astro selecionado, neste caso, as Estrelas criadas por ele. Segue o trecho de código para o cálculo do volume de uma estrela.
 
 ~~~Estrela.java
     @Override
