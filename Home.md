@@ -1,5 +1,9 @@
 # 🪐⭐ SPACE EXPO WIKI 🌌☄
 
+<div align="center">
+    <img src="https://github.com/NoemyT/CosmoCode_nT/blob/main/imgs/espaco.jpg">
+</div>
+
 __SPACE EXPO__ busca emular uma sandbox textual simples do __Espaço Sideral__, nele o usuário poderá criar galáxias, sistemas solares e entre outros astros, assim como calcular a força gravitacional entre dois corpos celestes. 
 
 O objetivo desta Wiki, é de fazer uma apresentação das __funcionalidades__ do código do projeto, assim como os __tratamentos de erros__ aplicados nele. Também será realizada a apresentação das classes que compõem o código com um maior detalhamento, seus atributos e métodos, e o que pode ser feito com seus objetos.
