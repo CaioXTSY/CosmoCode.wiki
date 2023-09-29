@@ -1,7 +1,7 @@
 # Tratamento de Erros - Suas Aplicações no Código
 
 <div align="center">
-    <img src="">
+    <img src="https://github.com/NoemyT/CosmoCode_nT/blob/main/imgs/error.jpg">
 </div> <br>
 
 Nesta seção será feita uma apresentação dos tratamentos de erros espalhados pelo código. A partir de funções da própria linguagem, Java neste caso, podemos prevenir erros ocasionados de maneira intencional ou não, provendo ao usuário o que ocorreu de errado, seja uma entrada inesperada ou um valor impossível.
@@ -40,3 +40,25 @@ public SistemaSolar(String nome, Galaxia galaxia) {
 |adicionarPlaneta()/removerPlaneta()|Estrela|planeta não pode ser nulo|
 |adicionarSistemaSolar()/removerSistemaSolar()|Galaxia|sistemaSolar não pode ser nulo|
 |adicionarEstrela()/removerEstrela()|SistemaSolar|estrela não pode ser nulo|
+
+---
+# InputMismatchException ≠
+
+~~~InputMismatchException.java
+catch (InputMismatchException e) {
+                System.out.println("\nInvalid input. Please enter a number.");
+}
+~~~
+
+- Esta exceção é utilizada para impedir entradas inválidas do usuário quando requisitado. Neste caso, a função __InputMismatchException__, é utilizada no menu __Cosmos__, para impedir o usuário de inserir letras ou caracteres inválidos nas opções do menu, que são todas numéricas. Evitando assim a quebra do código.
+
+---
+# Exception ❗❗
+
+~~~Exception.java
+catch (Exception e) {
+                System.out.println("\nAn unexpected error ocurred: " + e.getMessage());
+            }
+~~~
+
+- __Exception__ é utilizado no menu (__Cosmos__) para que, em casos onde um erro inesperado ocorra, o usuário seja informado do que pode ter acontecido por meio de uma mensagem.
