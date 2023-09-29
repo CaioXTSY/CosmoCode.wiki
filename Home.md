@@ -24,4 +24,4 @@ Outros
 * [CorpoCeleste](https://github.com/NoemyT/CosmoCode_nT/wiki/CorpoCeleste)🚀
 * [Gravitacional](https://github.com/NoemyT/CosmoCode_nT/wiki/Gravitacional)🚀
 * [Cosmos (Menu)](https://github.com/NoemyT/CosmoCode_nT/wiki/Cosmos)🚀
-* [Tratamento de Erros]()🚀
+* [Tratamento de Erros](https://github.com/NoemyT/CosmoCode_nT/wiki/Tratamento-de-Erros)🚀
