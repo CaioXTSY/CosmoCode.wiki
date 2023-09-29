@@ -23,5 +23,5 @@ Objetos
 Outros
 * [CorpoCeleste](https://github.com/NoemyT/CosmoCode_nT/wiki/CorpoCeleste)🚀
 * [Gravitacional](https://github.com/NoemyT/CosmoCode_nT/wiki/Gravitacional)🚀
-* [Cosmos]()🚀
+* [Cosmos](https://github.com/NoemyT/CosmoCode_nT/wiki/Cosmos)🚀
 * [Tratamento de Erros]()🚀
