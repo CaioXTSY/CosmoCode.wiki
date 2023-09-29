@@ -20,7 +20,7 @@ public SistemaSolar(String nome, Galaxia galaxia) {
         }
 ~~~
 
-- Esta exceção busca prevenir o usuário de realizar uma entrada inválida em alguma seção do código que requer um valor específico de entrada. Em nosso código ela é utilizada nos métodos de recebimento de valores para os atributos:
+- Esta exceção busca informar o usuário, por meio de uma mensagem, da impossibilidade de realizar uma entrada inválida em alguma seção do código que requer um valor específico de entrada. Em nosso código ela é utilizada nos métodos de recebimento de valores para os atributos/métodos:
 
 |atributo/método|classe|descrição|
 |--------|------|---------|
