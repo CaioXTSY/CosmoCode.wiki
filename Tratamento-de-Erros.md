@@ -1,0 +1,42 @@
+# Tratamento de Erros - Suas Aplicações no Código
+
+<div align="center">
+    <img src="">
+</div> <br>
+
+Nesta seção será feita uma apresentação dos tratamentos de erros espalhados pelo código. A partir de funções da própria linguagem, Java neste caso, podemos prevenir erros ocasionados de maneira intencional ou não, provendo ao usuário o que ocorreu de errado, seja uma entrada inesperada ou um valor impossível.
+
+---
+# IllegalArgumentException 🚫
+
+~~~IllegalArgumentException.java
+public SistemaSolar(String nome, Galaxia galaxia) {
+        if (nome == null || nome.trim().isEmpty()) {
+            throw new IllegalArgumentException("Name of the solar system cannot be null or empty.");
+        }
+        
+        if (galaxia == null) {
+            throw new IllegalArgumentException("Galaxy cannot be null.");
+        }
+~~~
+
+- Esta exceção busca prevenir o usuário de realizar uma entrada inválida em alguma seção do código que requer um valor específico de entrada. Em nosso código ela é utilizada nos métodos de recebimento de valores para os atributos:
+
+|atributo/método|classe|descrição|
+|--------|------|---------|
+|nome|CorpoCeleste/Galaxia/SistemaSolar|o atributo nome não pode ter valor nulo/vazio|
+|massa|CorpoCeleste|o atributo não pode ter um valor menor ou igual a 0|
+|idade|CorpoCeleste|o atributo não pode ter um valor menor que 0|
+|raio|Estrela/Planeta/Lua|o atributo não pode ter um valor menor ou igual a 0|
+|temperatura|Estrela|o atributo não pode ter um valor menor ou igual a 0|
+|tipoDeEstrela|Estrela|o atributo tipoDeEstrela não pode ser valor nulo|
+|sistemaSolar|Estrela|o atributo sistemaSolar não pode ser nulo|
+|distanciaAoSol|Planeta|o atributo não pode ter um valor menor ou igual a 0|
+|numeroDeLuas|Planeta|o atributo não pode ter um valor menor que 0|
+|estrelaOrbitada|Planeta|o atributo estrelaOrbitada não pode ser nulo|
+|planeta|Lua|o atributo planeta não pode ser nulo|
+|galaxia|SistemaSolar|o atributo galaxia não pode ser nulo|
+|adicionarLua()/removerLua()|Planeta|lua não pode ser nulo|
+|adicionarPlaneta()/removerPlaneta()|Estrela|planeta não pode ser nulo|
+|adicionarSistemaSolar()/removerSistemaSolar()|Galaxia|sistemaSolar não pode ser nulo|
+|adicionarEstrela()/removerEstrela()|SistemaSolar|estrela não pode ser nulo|
