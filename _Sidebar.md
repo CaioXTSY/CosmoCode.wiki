@@ -1,4 +1,4 @@
-# Conteúdos
+# Conteúdos(https://github.com/NoemyT/CosmoCode_nT/wiki)
 * [Galaxia](https://github.com/NoemyT/CosmoCode_nT/wiki/Galaxia)
 * [SistemaSolar](https://github.com/NoemyT/CosmoCode_nT/wiki/SistemaSolar)
 * [Estrela](https://github.com/NoemyT/CosmoCode_nT/wiki/Estrela)
@@ -7,4 +7,4 @@
 * [CorpoCeleste](https://github.com/NoemyT/CosmoCode_nT/wiki/CorpoCeleste)
 * [Gravitacional](https://github.com/NoemyT/CosmoCode_nT/wiki/Gravitacional)
 * [Cosmos (Menu)](https://github.com/NoemyT/CosmoCode_nT/wiki/Cosmos)
-* [Tratamento de Erros]()
+* [Tratamento de Erros](https://github.com/NoemyT/CosmoCode_nT/wiki/Tratamento-de-Erros)
